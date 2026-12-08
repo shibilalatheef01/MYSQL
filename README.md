@@ -3,6 +3,7 @@ MySQL practice and projects covering SQL queries, data manipulation, joins, aggr
 
 
 KEY TOPICS COVERED
+
 *JOINS & SET OPERATIONS: **'INNER JOIN, LEFT JOIN, RIGHT JOIN, and emulating FULL OUTER JOINusingUNION`
 
 Aggregations & Filtering: GROUP BY, HAVING, and aggregate functions like AVG()
@@ -11,4 +12,5 @@ Database Maintenance: Clearing table records while preserving structure (TRUNCAT
 
 
 Tool Used
+
 MySQL / MySQL Workbench
